@@ -1,4 +1,18 @@
-## Hi there 👋
+# Hi, I'm Debasmita 👋
+
+🎓 CSE Undergraduate @ KIIT | Class of 2028
+
+🤖 Aspiring **AI/ML Engineer** passionate about building intelligent, real-world applications.
+
+**Tech Stack:** Python · NumPy · Pandas · Scikit-learn · Streamlit · Git · Supabase
+
+**Currently Exploring:** Machine Learning, Computer Vision & Deep Learning.
+
+🚀 Building AI-powered projects and strengthening my foundations in ML.
+
+🎯 Open to AI/ML internships, collaborations & learning opportunities.
+
+*Learn. Build. Improve.*
 
 <!--
 **Miss-Jojo/Miss-Jojo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
