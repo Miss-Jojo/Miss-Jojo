@@ -4,13 +4,20 @@
 
 🤖 Aspiring **AI/ML Engineer** passionate about building intelligent, real-world applications.
 
-**Tech Stack:** Python · NumPy · Pandas · Scikit-learn · Streamlit · Git · Supabase
+### 🛠️ Tools & Technologies
+- **Languages:** Python
+- **Data Science:** NumPy, Pandas
+- **Machine Learning:** Scikit-learn
+- **App Development:** Streamlit
+- **Database:** Supabase
+- **Tools:** Git, GitHub
 
-**Currently Exploring:** Machine Learning, Computer Vision & Deep Learning.
+### 🚀 Currently Exploring
+- Machine Learning & Model Evaluation
+- Computer Vision & Deep Learning
+- Transformer Architectures
 
-🚀 Building AI-powered projects and strengthening my foundations in ML.
-
-🎯 Open to AI/ML internships, collaborations & learning opportunities.
+🎯 Open to AI/ML internships and collaborations.
 
 *Learn. Build. Improve.*
 
